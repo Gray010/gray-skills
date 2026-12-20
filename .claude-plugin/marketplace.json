@@ -1,0 +1,11 @@
+{
+  "name": "grays-skills",
+  "owner": { "name": "Gray" },
+  "plugins": [
+    {
+      "name": "gray-router",
+      "source": "./plugins/gray-router",
+      "description": "Loads the skill-router at session start so the right installed skills get used automatically."
+    }
+  ]
+}

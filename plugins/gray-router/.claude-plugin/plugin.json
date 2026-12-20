@@ -1,0 +1,6 @@
+{
+  "name": "gray-router",
+  "version": "0.1.0",
+  "description": "Makes Claude load the skill-router at the start of every session, so the right installed skills get used automatically.",
+  "author": { "name": "Gray" }
+}

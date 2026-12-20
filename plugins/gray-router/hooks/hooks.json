@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo For any task bigger than a quick question, load the skill-router skill first."
+          }
+        ]
+      }
+    ]
+  }
+}
