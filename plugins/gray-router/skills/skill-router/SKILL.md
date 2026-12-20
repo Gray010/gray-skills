@@ -49,4 +49,4 @@ Gray has ~600 skills installed. Their descriptions get cut off in the skill list
 
 - Gray's `how-to-talk-to-me` skill and preferences still apply: ask before building or heavy usage, but **don't ask permission to use a skill**; just say which one.
 - If a skill clearly would help but isn't installed, name it and say what it adds.
-- If the index seems stale (skills added or removed), rebuild it: `python3 scripts/build_index.py references/index.tsv` from this skill's folder.
+- If the index seems stale (skills added or removed), tell Gray to run `/gray-router:refresh-index`.
