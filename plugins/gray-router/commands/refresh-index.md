@@ -1,9 +1,9 @@
 ---
-description: Rescan installed skills, update the skill-router index in Gray010/grays-skills, bump the version and push to main.
+description: Rescan installed skills, update the skill-router index in Gray010/gray-skills, bump the version and push to main.
 ---
 Refresh the skill-router index in the marketplace repo. Do it straight away, no questions unless a step fails.
 
-1. Get the repo: use an existing clone of `Gray010/grays-skills` if there is one (check the working directory and `~/grays-skills`); otherwise clone it to `~/grays-skills`. `git pull` main first.
+1. Get the repo: use an existing clone of `Gray010/gray-skills` if there is one (check the working directory and `~/gray-skills`); otherwise clone it to `~/gray-skills`. `git pull` main first.
 2. From the repo root run:
    `python3 plugins/gray-router/skills/skill-router/scripts/build_index.py plugins/gray-router/skills/skill-router/references/index.tsv $ARGUMENTS`
 3. If the index file did not change, say "Index already up to date" and stop.

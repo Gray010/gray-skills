@@ -2,7 +2,7 @@
 
 Private Claude Code plugin marketplace.
 
-- Add: `/plugin marketplace add Gray010/grays-skills`
+- Add: `/plugin marketplace add Gray010/gray-skills`
 - Install: `/plugin install gray-router@grays-skills`
 - Update: `/plugin marketplace update grays-skills`
 
