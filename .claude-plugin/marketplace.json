@@ -1,11 +1,18 @@
 {
   "name": "grays-skills",
-  "owner": { "name": "Gray" },
+  "owner": {
+    "name": "Gray"
+  },
   "plugins": [
     {
       "name": "gray-router",
       "source": "./plugins/gray-router",
       "description": "Loads the skill-router at session start so the right installed skills get used automatically."
+    },
+    {
+      "name": "how-to-talk-to-me",
+      "source": "./plugins/how-to-talk-to-me",
+      "description": "Sets tone, language, format and working style for every conversation with Gray."
     }
   ]
 }
