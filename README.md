@@ -7,3 +7,5 @@ Private Claude Code plugin marketplace.
 - Update: `/plugin marketplace update grays-skills`
 
 Bump `version` in a plugin's `.claude-plugin/plugin.json` on every change, or installed copies won't update.
+
+Full setup (what is installed, what is in the hub, to-do): see [SKILLS.md](SKILLS.md).
