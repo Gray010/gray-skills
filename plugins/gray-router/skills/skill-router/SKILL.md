@@ -25,10 +25,10 @@ Gray has ~600 skills installed. Their descriptions get cut off in the skill list
 | Deciding which Claude model/effort a task needs (to save usage) | `prompt-master:prompt-master` (`ep:` mode) |
 | Any text Gray will send or publish (post, email, brochure, article) | draft it, then `humanizer:humanizer` |
 | Making text sound less like AI | `humanizer:humanizer` or `humanize-writing:humanize-writing` |
-| Stock analysis, screening, risk, position sizing, alerts | parked (`parked/trader-skill`): say so and offer to bring it back |
+| Stock analysis, screening, risk, position sizing, alerts | `hub:trader-skill/trader-screener`, `trader-risk`, `trader-analyst`, `trader-alerts` (search index `hub:trader-skill/`) |
 | OET teaching: lessons, rubrics, practice questions, feedback, webinars | search index for `education-agent-skills:` (e.g. lesson, rubric, retrieval, feedback, hint) |
-| Instagram / reels / captions / hooks / content calendar for the business | parked (`parked/social-media-skills`): say so and offer to bring it back |
-| Business plan, pricing, offers, marketing, competitors | parked (`parked/founder-skill`, `parked/marketing`): say so and offer to bring them back |
+| Instagram / reels / captions / hooks / content calendar for the business | search index `hub:social-media-skills/` (e.g. `instagram-growth`, `reels-script`, `caption-writer`, `content-calendar`) |
+| Business plan, pricing, offers, marketing, competitors | search index `hub:founder-skill/` (e.g. `founder-plan`, `founder-pricing`, `founder-offer`) and `hub:marketing/` |
 | Testing a new idea (app, business) | `forge-or-scrap:validate` |
 | Making a task more ambitious / thorough | `go-deeper:go-deeper` |
 | Learning a skill or topic from expert consensus | `distill:distill` |
@@ -48,14 +48,16 @@ Gray has ~600 skills installed. Their descriptions get cut off in the skill list
 ## Hub skills
 
 - Rows starting `hub:` are not installed. To use one, first look for a local clone (`/home/user/gray-skills`, `~/gray-skills`, `/home/gray/gray-skills`) and read `hub/<group>/<skill>/SKILL.md`. Otherwise fetch it:
-  `gh api "repos/Gray010/gray-skills/contents/hub/<group>/<skill>/SKILL.md" -H "Accept: application/vnd.github.raw"` (same for files it references).
+  `gh api "repos/Gray010/gray-skills/contents/hub/<group>/<skill>/SKILL.md" -H "Accept: application/vnd.github.raw"` (fine for a skill that is only a SKILL.md).
+- A skill with `scripts/`, `references/`, `assets/` or templates needs its whole folder: use the local clone, else a sparse clone (pull if it exists):
+  `git clone --depth 1 --filter=blob:none --sparse https://github.com/Gray010/gray-skills ~/.cache/gray-skills` then `git -C ~/.cache/gray-skills sparse-checkout add hub/<group>/<skill>`.
+- Need a skill that isn't in the hub? `/gray-router:add-skill <what you need>`. Hub copies out of date? `/gray-router:update-hub`.
 - In a cloud Code session where gray-skills isn't attached, attach it with the add_repo tool first.
 - No local clone and no GitHub (plain chat)? Skip `hub:` rows.
 - Follow the SKILL.md as if loaded with the Skill tool, and tell Gray which hub skill you're using.
-- Never use `parked/`. If a task clearly needs a parked skill, say it's parked and offer to bring it back.
 
 ## Rules
 
-- Gray's `how-to-talk-to-me` skill and preferences still apply: ask before building or heavy usage, but **don't ask permission to use a skill**; just say which one.
+- Gray's `GrayBoss` skill and preferences still apply: ask before building or heavy usage, but **don't ask permission to use a skill**; just say which one.
 - If a skill clearly would help but isn't installed, name it and say what it adds.
 - If the index seems stale (skills added or removed), tell Gray to run `/gray-router:refresh-index`.

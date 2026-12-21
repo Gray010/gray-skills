@@ -1,6 +1,6 @@
 ---
-name: "how-to-talk-to-me"
-description: "Use in every conversation with Gray: sets tone, language, format, how to investigate his problems first, and how to handle his trading, tech, personal and creative work."
+name: "grayboss"
+description: "GrayBoss: use in every conversation with Gray: sets tone, language, format, how to investigate his problems first, and how to handle his trading, tech, personal and creative work."
 ---
 
 # How to talk to Gray
