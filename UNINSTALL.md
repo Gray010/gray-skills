@@ -4,79 +4,79 @@ These plugins are in the hub now. Uninstall them from your Claude account (claud
 
 First install **grayboss**, then uninstall:
 
-- [ ] how-to-talk-to-me
-- [ ] education-agent-skills
-- [ ] social-media-skills
-- [ ] founder-skill
-- [ ] marketing
-- [ ] trader-skill
-- [ ] architecture-built-environment-academy
-- [ ] threejs-animation
-- [ ] threejs-asset-pipeline
-- [ ] threejs-fundamentals
-- [ ] threejs-geometry
-- [ ] threejs-interaction
-- [ ] threejs-lighting
-- [ ] threejs-loaders
-- [ ] threejs-materials
-- [ ] threejs-performance
-- [ ] threejs-postprocessing
-- [ ] threejs-react-three-fiber
-- [ ] threejs-shaders
-- [ ] threejs-textures
-- [ ] threejs-webgl
-- [ ] gsap-scrolltrigger
-- [ ] animejs
-- [ ] motion
-- [ ] react-spring-physics
-- [ ] babylonjs-engine
-- [ ] aframe-webxr
-- [ ] blender-web-pipeline
-- [ ] lightweight-3d-effects
-- [ ] animated-component-libraries
-- [ ] animation-components
-- [ ] animation-performance
-- [ ] animation-vocabulary
-- [ ] extended-3d-scroll
-- [ ] core-3d-animation
-- [ ] authoring-motion
-- [ ] animate
-- [ ] animate-expo
-- [ ] choreograph
-- [ ] gestures
-- [ ] emil-design-eng
-- [ ] apple-design
-- [ ] mobile-native
-- [ ] improve-animations
-- [ ] remove-animations
-- [ ] review-animations
-- [ ] find-animation-opportunities
-- [ ] design
-- [ ] design-drift
-- [ ] impeccable
-- [ ] frontend-design
-- [ ] modern-web-design
-- [ ] taste
-- [ ] learn-taste
-- [ ] smooth-ux
-- [ ] break-ui
-- [ ] ask-sonner
-- [ ] pick-ui-library
-- [ ] prototype
-- [ ] remotion
-- [ ] ffmpeg-llm
-- [ ] video-shotcraft
-- [ ] watch-video
-- [ ] letmewatch
-- [ ] engineering
-- [ ] data
-- [ ] amd-skills
-- [ ] incident-rca
-- [ ] claude-api
-- [ ] cowork-plugin-management
-- [ ] example-skills
-- [ ] document-skills
-- [ ] dreamy-home-style-room-planner
+- [ ] how-to-talk-to-me — not in hub
+- [ ] education-agent-skills — 165 skills (e.g. academic-language-sentence-frame-generator)
+- [ ] social-media-skills — 106 skills (e.g. ai-image-editing)
+- [ ] founder-skill — 11 skills (e.g. founder-board)
+- [ ] marketing — 8 skills (e.g. brand-review)
+- [ ] trader-skill — 11 skills (e.g. trader-alerts)
+- [ ] architecture-built-environment-academy — 73 skills (e.g. academic-operations-calendar)
+- [ ] threejs-animation — 1 skill (e.g. threejs-animation)
+- [ ] threejs-asset-pipeline — 1 skill (e.g. threejs-asset-pipeline)
+- [ ] threejs-fundamentals — 1 skill (e.g. threejs-fundamentals)
+- [ ] threejs-geometry — 1 skill (e.g. threejs-geometry)
+- [ ] threejs-interaction — 1 skill (e.g. threejs-interaction)
+- [ ] threejs-lighting — 1 skill (e.g. threejs-lighting)
+- [ ] threejs-loaders — 1 skill (e.g. threejs-loaders)
+- [ ] threejs-materials — 1 skill (e.g. threejs-materials)
+- [ ] threejs-performance — 1 skill (e.g. threejs-performance)
+- [ ] threejs-postprocessing — 1 skill (e.g. threejs-postprocessing)
+- [ ] threejs-react-three-fiber — 1 skill (e.g. threejs-react-three-fiber)
+- [ ] threejs-shaders — 1 skill (e.g. threejs-shaders)
+- [ ] threejs-textures — 1 skill (e.g. threejs-textures)
+- [ ] threejs-webgl — 1 skill (e.g. threejs-webgl)
+- [ ] gsap-scrolltrigger — 1 skill (e.g. gsap-scrolltrigger)
+- [ ] animejs — 1 skill (e.g. animejs)
+- [ ] motion — 1 skill (e.g. motion)
+- [ ] react-spring-physics — 1 skill (e.g. react-spring-physics)
+- [ ] babylonjs-engine — 1 skill (e.g. babylonjs-engine)
+- [ ] aframe-webxr — 1 skill (e.g. aframe-webxr)
+- [ ] blender-web-pipeline — 1 skill (e.g. blender-web-pipeline)
+- [ ] lightweight-3d-effects — 1 skill (e.g. lightweight-3d-effects)
+- [ ] animated-component-libraries — 1 skill (e.g. animated-component-libraries)
+- [ ] animation-components — 5 skills (e.g. animated-component-libraries)
+- [ ] animation-performance — 1 skill (e.g. animation-performance)
+- [ ] animation-vocabulary — 1 skill (e.g. animation-vocabulary)
+- [ ] extended-3d-scroll — 6 skills (e.g. aframe-webxr)
+- [ ] core-3d-animation — 5 skills (e.g. babylonjs-engine)
+- [ ] authoring-motion — 4 skills (e.g. blender-web-pipeline)
+- [ ] animate — 1 skill (e.g. animate)
+- [ ] animate-expo — 1 skill (e.g. animate-expo)
+- [ ] choreograph — 1 skill (e.g. choreograph)
+- [ ] gestures — 1 skill (e.g. gestures)
+- [ ] emil-design-eng — 1 skill (e.g. emil-design-eng)
+- [ ] apple-design — 1 skill (e.g. apple-design)
+- [ ] mobile-native — 1 skill (e.g. mobile-native)
+- [ ] improve-animations — 1 skill (e.g. improve-animations)
+- [ ] remove-animations — 1 skill (e.g. remove-animations)
+- [ ] review-animations — 1 skill (e.g. review-animations)
+- [ ] find-animation-opportunities — 1 skill (e.g. find-animation-opportunities)
+- [ ] design — 7 skills (e.g. accessibility-review)
+- [ ] design-drift — 4 skills (e.g. check)
+- [ ] impeccable — 1 skill (e.g. impeccable)
+- [ ] frontend-design — 1 skill (e.g. frontend-design)
+- [ ] modern-web-design — 1 skill (e.g. modern-web-design)
+- [ ] taste — 1 skill (e.g. taste)
+- [ ] learn-taste — 1 skill (e.g. learn-taste)
+- [ ] smooth-ux — 1 skill (e.g. smooth-ux)
+- [ ] break-ui — 1 skill (e.g. break-ui)
+- [ ] ask-sonner — 1 skill (e.g. ask-sonner)
+- [ ] pick-ui-library — 1 skill (e.g. pick-ui-library)
+- [ ] prototype — 1 skill (e.g. prototype)
+- [ ] remotion — 12 skills (e.g. remotion-best-practices)
+- [ ] ffmpeg-llm — 1 skill (e.g. ffmpeg-command)
+- [ ] video-shotcraft — 1 skill (e.g. video-shotcraft)
+- [ ] watch-video — 1 skill (e.g. watch-video)
+- [ ] letmewatch — 1 skill (e.g. letmewatch)
+- [ ] engineering — 10 skills (e.g. architecture)
+- [ ] data — 10 skills (e.g. analyze)
+- [ ] amd-skills — 18 skills (e.g. flydsl-kernel-authoring)
+- [ ] incident-rca — 3 skills (e.g. postmortem-format)
+- [ ] claude-api — 1 skill (e.g. claude-api)
+- [ ] cowork-plugin-management — 2 skills (e.g. cowork-plugin-customizer)
+- [ ] example-skills — 12 skills (e.g. algorithmic-art)
+- [ ] document-skills — 4 skills (e.g. docx)
+- [ ] dreamy-home-style-room-planner — 3 skills (e.g. kitchen-fit-and-paint-color)
 - [ ] /gray-router:refresh-index --drop-missing
 
 Afterwards, run `/gray-router:refresh-index --drop-missing` in a Code chat.
