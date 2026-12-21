@@ -25,25 +25,34 @@ Gray has ~600 skills installed. Their descriptions get cut off in the skill list
 | Deciding which Claude model/effort a task needs (to save usage) | `prompt-master:prompt-master` (`ep:` mode) |
 | Any text Gray will send or publish (post, email, brochure, article) | draft it, then `humanizer:humanizer` |
 | Making text sound less like AI | `humanizer:humanizer` or `humanize-writing:humanize-writing` |
-| Stock analysis, screening, risk, position sizing, alerts | `trader-skill:*`: `trader-screener`, `trader-risk`, `trader-budget`, `trader-analyst`, `trader-news`, `trader-alerts` |
+| Stock analysis, screening, risk, position sizing, alerts | parked (`parked/trader-skill`): say so and offer to bring it back |
 | OET teaching: lessons, rubrics, practice questions, feedback, webinars | search index for `education-agent-skills:` (e.g. lesson, rubric, retrieval, feedback, hint) |
-| Instagram / reels / captions / hooks / content calendar for the business | search index for `social-media-skills:` (e.g. `reels-script`, `caption-writer`, `hook-writer`, `instagram-growth`, `carousel-writer`) |
-| Business plan, pricing, offers, marketing, competitors | `founder-skill:*` (`founder-pricing`, `founder-offer`, `founder-marketing`, `founder-plan`) or `marketing:*` |
+| Instagram / reels / captions / hooks / content calendar for the business | parked (`parked/social-media-skills`): say so and offer to bring it back |
+| Business plan, pricing, offers, marketing, competitors | parked (`parked/founder-skill`, `parked/marketing`): say so and offer to bring them back |
 | Testing a new idea (app, business) | `forge-or-scrap:validate` |
 | Making a task more ambitious / thorough | `go-deeper:go-deeper` |
 | Learning a skill or topic from expert consensus | `distill:distill` |
 | Gray wants to understand something (teach, explain, quiz) | `anthropic-skills:learn` or `socratic-reading:socratic-reading` |
 | Bug, error, something broken in code | `superpowers:systematic-debugging` |
 | Planning a new app or feature (pet app, NAS, screener, LED, kundli) | `superpowers:brainstorming`, then `superpowers:writing-plans` |
-| Android / Kotlin code | `kotlinsense:kotlin-android-patterns`, `kotlinsense:kotlin-diagnostics` |
-| Web UI design, landing pages | `frontend-design:frontend-design`, `impeccable:impeccable` |
-| Animation or 3D on the web | search index: `gsap`, `threejs`, `motion`, `animejs`, `lottie` |
-| Making or editing video | `remotion:*`, `ffmpeg-llm:ffmpeg-command`, `video-shotcraft:video-shotcraft` |
-| Watching or analysing a video file/link | `watch-video:watch-video` or `letmewatch:letmewatch` |
-| Data analysis, charts, dashboards | `data:*` (`analyze`, `create-viz`, `build-dashboard`) |
+| Android / Kotlin code | `kotlinsense:kotlin-android-patterns`, `kotlinsense:kotlin-diagnostics`; also search index for `hub:repo-android/` (compose, workmanager, glance, litert, ...) |
+| Web UI design, landing pages | `hub:frontend-design/frontend-design`, `hub:impeccable/impeccable` |
+| Animation or 3D on the web | search index (`hub:` rows): `gsap`, `threejs`, `motion`, `animejs`, `lottie` |
+| Making or editing video | `hub:remotion/*`, `hub:ffmpeg-llm/ffmpeg-command`, `hub:video-shotcraft/video-shotcraft` |
+| Watching or analysing a video file/link | `hub:watch-video/watch-video` or `hub:letmewatch/letmewatch` |
+| Data analysis, charts, dashboards | `hub:data/*` (`analyze`, `create-viz`, `build-dashboard`) |
 | Word / PDF / PowerPoint / Excel files | `anthropic-skills:docx`, `pdf`, `pptx`, `xlsx` |
 | Reading a book with Gray | `reading-companion:reading-companion` |
 | After a big recommendation or plan he may act on | `discernment-nudge:discernment-nudge` |
+
+## Hub skills
+
+- Rows starting `hub:` are not installed. To use one, first look for a local clone (`/home/user/gray-skills`, `~/gray-skills`, `/home/gray/gray-skills`) and read `hub/<group>/<skill>/SKILL.md`. Otherwise fetch it:
+  `gh api "repos/Gray010/gray-skills/contents/hub/<group>/<skill>/SKILL.md" -H "Accept: application/vnd.github.raw"` (same for files it references).
+- In a cloud Code session where gray-skills isn't attached, attach it with the add_repo tool first.
+- No local clone and no GitHub (plain chat)? Skip `hub:` rows.
+- Follow the SKILL.md as if loaded with the Skill tool, and tell Gray which hub skill you're using.
+- Never use `parked/`. If a task clearly needs a parked skill, say it's parked and offer to bring it back.
 
 ## Rules
 

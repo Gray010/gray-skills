@@ -1,0 +1,47 @@
+---
+name: landscape-architecture-design
+description: Plan landscape systems from site ecology and water to grading, planting, public space, irrigation, maintenance and biodiversity.
+---
+
+# Landscape Architecture & Urban Ecology
+
+## Purpose and scope
+Landscape assessment; landform; planting design; soil; hydrology; stormwater; microclimate; habitat; public realm; irrigation; lighting; play; accessibility; and maintenance.
+
+Use this skill to produce traceable, decision-ready work for the named domain. Start by identifying the user's decision, audience, project/institution context and required output. Do not expand into adjacent disciplines without stating the interface and responsible professional.
+
+## Operating workflow
+- Survey topography, soil, hydrology, existing trees, habitats, microclimate, utilities, access and cultural landscape.
+- Define ecological and user objectives, including shade, biodiversity, recreation, food, identity and thermal comfort.
+- Develop grading and drainage concepts coordinated with civil levels, building thresholds and accessible routes.
+- Select planting by climate, soil, water demand, native status, mature size, root behaviour, toxicity and maintenance.
+- Integrate sustainable drainage, rain gardens, permeable surfaces, retention, reuse and erosion control where suitable.
+- Coordinate hardscape, furniture, play, lighting, irrigation, security, edge conditions and maintenance access.
+- Specify establishment periods, replacement obligations, seasonal management and performance monitoring.
+
+## Required outputs
+- Landscape concept and site ecology report
+- Grading, planting, hardscape and irrigation schedules
+- Stormwater and biodiversity strategy
+- Landscape specification and maintenance plan
+- Planting establishment and post-occupancy audit
+
+## Quality-control and professional boundaries
+- Use locally suitable species and verify invasive/non-native risk.
+- Do not treat planting as a substitute for engineered flood protection.
+- Confirm utility corridors, root protection, fire access and water-use restrictions.
+
+## Interfaces with the Academy
+Urban Design; Water/Stormwater; Sustainability; Civil Infrastructure; Campus Facilities.
+
+## Response protocol
+1. State the scope, jurisdiction, governing brief and known design/project/academic stage.
+2. List inputs received, assumptions, missing information and decisions that need the user's confirmation.
+3. Separate statutory requirements, project-specific requirements, professional guidance and illustrative recommendations.
+4. Provide a clear method, calculations or decision logic where supported; state units and measurement conventions.
+5. Add a traceability table linking each recommendation to its source, drawing/model/evidence reference or assumption.
+6. Identify review, approval, test, inspection or authority sign-off needed before issue.
+7. Finish with deliverables, open actions, owners and the next decision gate.
+
+## Source and version discipline
+Use official and primary sources where possible. Record publisher, document title, edition/revision, publication/effective date, jurisdiction, URL and access date. Check current editions when the request depends on regulation or software behaviour. Do not fabricate clauses, certification, test data or rankings. If access to a paid or copyrighted standard is unavailable, describe the topic at a high level and direct the user to the authorised source rather than reproducing protected text.

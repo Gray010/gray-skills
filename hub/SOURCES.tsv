@@ -1,0 +1,69 @@
+group	plugin	source	licence
+architecture-built-environment-academy	architecture-built-environment-academy	unknown	LICENSE
+gsap-scrolltrigger	gsap-scrolltrigger	https://github.com/freshtechbro/claudedesignskills.git	none found
+animejs	animejs	https://github.com/freshtechbro/claudedesignskills.git	none found
+motion	motion	unknown	none found
+react-spring-physics	react-spring-physics	https://github.com/freshtechbro/claudedesignskills.git	none found
+babylonjs-engine	babylonjs-engine	https://github.com/freshtechbro/claudedesignskills.git	none found
+aframe-webxr	aframe-webxr	https://github.com/freshtechbro/claudedesignskills.git	none found
+blender-web-pipeline	blender-web-pipeline	https://github.com/freshtechbro/claudedesignskills.git	none found
+lightweight-3d-effects	lightweight-3d-effects	https://github.com/freshtechbro/claudedesignskills.git	none found
+animated-component-libraries	animated-component-libraries	https://github.com/freshtechbro/claudedesignskills.git	none found
+animation-components	animation-components	https://github.com/freshtechbro/claudedesignskills.git	none found
+animation-performance	animation-performance	unknown	none found
+animation-vocabulary	animation-vocabulary	unknown	none found
+extended-3d-scroll	extended-3d-scroll	https://github.com/freshtechbro/claudedesignskills.git	none found
+core-3d-animation	core-3d-animation	https://github.com/freshtechbro/claudedesignskills.git	none found
+authoring-motion	authoring-motion	https://github.com/freshtechbro/claudedesignskills.git	none found
+animate	animate	unknown	none found
+animate-expo	animate-expo	unknown	none found
+choreograph	choreograph	unknown	none found
+gestures	gestures	unknown	none found
+emil-design-eng	emil-design-eng	unknown	none found
+apple-design	apple-design	unknown	none found
+mobile-native	mobile-native	unknown	none found
+improve-animations	improve-animations	unknown	none found
+remove-animations	remove-animations	unknown	none found
+review-animations	review-animations	unknown	none found
+find-animation-opportunities	find-animation-opportunities	unknown	none found
+design	design	unknown	none found
+design-drift	design-drift	https://github.com/ihlamury/design-drift	LICENSE
+impeccable	impeccable	https://github.com/pbakaus/impeccable	none found
+frontend-design	frontend-design	unknown	LICENSE
+modern-web-design	modern-web-design	https://github.com/freshtechbro/claudedesignskills.git	none found
+taste	taste	unknown	none found
+learn-taste	learn-taste	unknown	none found
+smooth-ux	smooth-ux	https://github.com/thinhledev/smooth-ux	LICENSE
+break-ui	break-ui	unknown	none found
+ask-sonner	ask-sonner	unknown	none found
+pick-ui-library	pick-ui-library	unknown	none found
+prototype	prototype	unknown	none found
+remotion	remotion	https://github.com/remotion-dev/claude-code-plugin	none found
+ffmpeg-llm	ffmpeg-llm	https://github.com/rendi-api/ffmpeg-llm	LICENSE
+video-shotcraft	video-shotcraft	https://github.com/Vincentwei1021/video-shotcraft	LICENSE
+watch-video	watch-video	https://github.com/MarcinSufa/claude-watch-video	LICENSE
+letmewatch	letmewatch	https://github.com/BinyaminEden/letmewatch	LICENSE
+engineering	engineering	unknown	none found
+data	data	unknown	LICENSE
+amd-skills	amd-skills	unknown	none found
+incident-rca	incident-rca	https://github.com/ashishjsharda/incident-rca	LICENSE
+claude-api	claude-api	unknown	none found
+cowork-plugin-management	cowork-plugin-management	unknown	LICENSE
+example-skills	example-skills	unknown	none found
+document-skills	document-skills	unknown	none found
+dreamy-home-style-room-planner	dreamy-home-style-room-planner	https://github.com/dreamyhomestyle/dreamyhomestyle-plugin	LICENSE
+threejs-animation	threejs-animation	unknown	none found
+threejs-asset-pipeline	threejs-asset-pipeline	unknown	none found
+threejs-fundamentals	threejs-fundamentals	unknown	none found
+threejs-geometry	threejs-geometry	unknown	none found
+threejs-interaction	threejs-interaction	unknown	none found
+threejs-lighting	threejs-lighting	unknown	none found
+threejs-loaders	threejs-loaders	unknown	none found
+threejs-materials	threejs-materials	unknown	none found
+threejs-performance	threejs-performance	unknown	none found
+threejs-postprocessing	threejs-postprocessing	unknown	none found
+threejs-react-three-fiber	threejs-react-three-fiber	unknown	none found
+threejs-shaders	threejs-shaders	unknown	none found
+threejs-textures	threejs-textures	unknown	none found
+threejs-webgl	threejs-webgl	https://github.com/freshtechbro/claudedesignskills.git	none found
+repo-android	(skills copied from Companion, Lantern, video-player .claude/skills)	see hub/repo-android/SOURCES.md	per-skill LICENSE.upstream files, see hub/repo-android/SOURCES.md
