@@ -5,7 +5,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "d=\"${CLAUDE_PLUGIN_ROOT}/skills/skill-router\"; echo \"Skill router (preloaded; no need to call the Skill tool for it). <this skill's folder> = $d\"; awk 'f>=2; /^---$/{f++}' \"$d/SKILL.md\""
+            "command": "d=\"${CLAUDE_PLUGIN_ROOT}/skills/skill-router\"; echo \"MANDATORY - skill router is already loaded below. You MUST follow it on every task before you reply or act. Do not call the Skill tool for it. <this skill's folder> = $d\"; awk 'f>=2; /^---$/{f++}' \"$d/SKILL.md\""
           }
         ]
       }
