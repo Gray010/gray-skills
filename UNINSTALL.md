@@ -1,0 +1,82 @@
+# Uninstall list
+
+These plugins are in the hub now. Uninstall them from your Claude account (claude.ai > Customize > Plugins). Full context: SKILLS.md.
+
+First install **grayboss**, then uninstall:
+
+- [ ] how-to-talk-to-me
+- [ ] education-agent-skills
+- [ ] social-media-skills
+- [ ] founder-skill
+- [ ] marketing
+- [ ] trader-skill
+- [ ] architecture-built-environment-academy
+- [ ] threejs-animation
+- [ ] threejs-asset-pipeline
+- [ ] threejs-fundamentals
+- [ ] threejs-geometry
+- [ ] threejs-interaction
+- [ ] threejs-lighting
+- [ ] threejs-loaders
+- [ ] threejs-materials
+- [ ] threejs-performance
+- [ ] threejs-postprocessing
+- [ ] threejs-react-three-fiber
+- [ ] threejs-shaders
+- [ ] threejs-textures
+- [ ] threejs-webgl
+- [ ] gsap-scrolltrigger
+- [ ] animejs
+- [ ] motion
+- [ ] react-spring-physics
+- [ ] babylonjs-engine
+- [ ] aframe-webxr
+- [ ] blender-web-pipeline
+- [ ] lightweight-3d-effects
+- [ ] animated-component-libraries
+- [ ] animation-components
+- [ ] animation-performance
+- [ ] animation-vocabulary
+- [ ] extended-3d-scroll
+- [ ] core-3d-animation
+- [ ] authoring-motion
+- [ ] animate
+- [ ] animate-expo
+- [ ] choreograph
+- [ ] gestures
+- [ ] emil-design-eng
+- [ ] apple-design
+- [ ] mobile-native
+- [ ] improve-animations
+- [ ] remove-animations
+- [ ] review-animations
+- [ ] find-animation-opportunities
+- [ ] design
+- [ ] design-drift
+- [ ] impeccable
+- [ ] frontend-design
+- [ ] modern-web-design
+- [ ] taste
+- [ ] learn-taste
+- [ ] smooth-ux
+- [ ] break-ui
+- [ ] ask-sonner
+- [ ] pick-ui-library
+- [ ] prototype
+- [ ] remotion
+- [ ] ffmpeg-llm
+- [ ] video-shotcraft
+- [ ] watch-video
+- [ ] letmewatch
+- [ ] engineering
+- [ ] data
+- [ ] amd-skills
+- [ ] incident-rca
+- [ ] claude-api
+- [ ] cowork-plugin-management
+- [ ] example-skills
+- [ ] document-skills
+- [ ] dreamy-home-style-room-planner
+- [ ] /gray-router:refresh-index --drop-missing
+
+Afterwards, run `/gray-router:refresh-index --drop-missing` in a Code chat.
