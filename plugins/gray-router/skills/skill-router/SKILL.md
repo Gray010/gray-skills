@@ -26,7 +26,7 @@ Gray has ~600 skills installed. Their descriptions get cut off in the skill list
 | Any text Gray will send or publish (post, email, brochure, article) | draft it, then `humanizer:humanizer` |
 | Making text sound less like AI | `humanizer:humanizer` or `humanize-writing:humanize-writing` |
 | Stock analysis, screening, risk, position sizing, alerts | `hub:trader-skill/trader-screener`, `trader-risk`, `trader-analyst`, `trader-alerts` (search index `hub:trader-skill/`) |
-| OET teaching: lessons, rubrics, practice questions, feedback, webinars | search index for `education-agent-skills:` (e.g. lesson, rubric, retrieval, feedback, hint) |
+| OET teaching: lessons, rubrics, practice questions, feedback, webinars | search index `hub:education-agent-skills/` (e.g. lesson, rubric, retrieval, feedback, hint); needs a Code session |
 | Instagram / reels / captions / hooks / content calendar for the business | search index `hub:social-media-skills/` (e.g. `instagram-growth`, `reels-script`, `caption-writer`, `content-calendar`) |
 | Business plan, pricing, offers, marketing, competitors | search index `hub:founder-skill/` (e.g. `founder-plan`, `founder-pricing`, `founder-offer`) and `hub:marketing/` |
 | Testing a new idea (app, business) | `forge-or-scrap:validate` |
