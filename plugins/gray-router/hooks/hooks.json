@@ -9,6 +9,16 @@
           }
         ]
       }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo 'Skill router: if this message asks for anything to be produced, changed, fixed, reviewed, decided or analysed, find and load the matching skill BEFORE you answer or ask questions, and start your reply with the numbered list of every skill that fits, marking the one you use (or \"No skill: <reason>\"). Exempt: casual chat, one-line facts, short replies continuing the current task.'"
+          }
+        ]
+      }
     ]
   }
 }
