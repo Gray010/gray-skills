@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo \"MANDATORY - GrayBoss is already loaded below. You MUST follow it in every reply this session. Do not call the Skill tool for it.\"; awk 'f>=2; /^---$/{f++}' \"${CLAUDE_PLUGIN_ROOT}/skills/grayboss/SKILL.md\""
+          }
+        ]
+      }
+    ]
+  }
+}
